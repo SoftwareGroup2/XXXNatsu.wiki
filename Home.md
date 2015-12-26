@@ -1,1 +1,13 @@
-Welcome to the XXXNatsu wiki!
+# Welcome to the XXXNatsu wiki!
+
+### ディレクトリ構成
+├── Function.md
+├── README.md
+├── bin
+│   └── 実行ファイルの出力先
+├── data
+│   └── カレンダーファイル (.csv)
+├── game
+│   └── プログラムのソース(.c,.h)
+└── img
+    └── 画像(githubで公開に使ったり)
